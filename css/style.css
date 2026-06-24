@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  color: #222;
+}
+
+/* ── Cabeçalho ── */
+#cabecalho {
+  background-color: #1a2235;
+  color: #fff;
+  padding: 18px 32px;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+/* ── Layout principal ── */
+#painel-principal {
+  display: flex;
+  justify-content: center;
+  padding: 32px;
+}
+
+.cartao {
+  background: #fff;
+  border-radius: 8px;
+  padding: 28px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 480px;
+}
+
+/* ── Adicionar nova tarefa ── */
+#grupo-nova-tarefa {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+#campo-nova-tarefa {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+#campo-nova-tarefa:focus {
+  border-color: #1a6ef5;
+}
+
+#botao-adicionar {
+  background-color: #1a6ef5;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+#botao-adicionar:hover {
+  background-color: #1558c0;
+}
+
+/* ── Resumo ── */
+#resumo-tarefas {
+  margin-bottom: 14px;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* ── Lista de tarefas ── */
+#lista-tarefas {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.item-tarefa {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 12px 14px;
+}
+
+.texto-tarefa {
+  flex: 1;
+  font-size: 0.95rem;
+  word-break: break-word;
+}
+
+.botao-concluir {
+  background-color: #fff;
+  color: #1a8a3a;
+  border: 1px solid #1a8a3a;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.botao-concluir:hover {
+  background-color: #1a8a3a;
+  color: #fff;
+}
+
+.botao-remover {
+  background-color: #fff;
+  color: #cc0000;
+  border: 1px solid #cc0000;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.botao-remover:hover {
+  background-color: #cc0000;
+  color: #fff;
+}
+
+/* ── Tarefa concluída ── */
+.item-tarefa.concluida .texto-tarefa {
+  text-decoration: line-through;
+  color: #999;
+}
