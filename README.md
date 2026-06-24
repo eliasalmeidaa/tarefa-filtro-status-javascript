@@ -34,8 +34,8 @@ atividade-js-tarefas/
 ## 🚀 Como executar
 
 ```bash
-git clone https://github.com/eliasalmeidaa/atividade-js-tarefas.git
-cd atividade-js-tarefas
+git clone https://github.com/eliasalmeidaa/tarefa-filtro-status-javascript.git
+cd tarefa-filtro-status-javascript
 ```
 
 Depois, abra o `index.html` no navegador.
