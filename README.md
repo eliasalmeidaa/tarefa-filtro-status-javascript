@@ -9,10 +9,10 @@ Lista de tarefas (to-do list) onde o usuário pode adicionar, concluir e remover
 ## ⚙️ Funcionalidades
 
 - **Adicionar tarefa** — campo de texto + botão, com validação de campo vazio.
-- **Renderização dinâmica** — toda vez que o estado muda, a lista é limpa e recriada do array `tarefas`.
-- **Marcar como concluída** *(em desenvolvimento)* — alterna o status da tarefa e aplica estilo riscado.
-- **Remover tarefa** *(em desenvolvimento)* — remove o item do array e da tela.
-- **Contador de pendentes** *(em desenvolvimento)* — mostra quantas tarefas ainda não foram concluídas.
+- **Renderização dinâmica** — toda vez que o estado muda, a lista é limpa e recriada a partir do array `tarefas`.
+- **Marcar como concluída** — alterna o status da tarefa (`concluida: true/false`) e aplica estilo riscado/acinzentado via classe CSS.
+- **Remover tarefa** — remove o item do array (usando `Array.filter`, comparando por `id` único) e da tela.
+- **Contador de pendentes** — mostra em tempo real quantas tarefas ainda não foram concluídas.
 
 ## 🛠️ Tecnologias utilizadas
 
@@ -23,7 +23,7 @@ Lista de tarefas (to-do list) onde o usuário pode adicionar, concluir e remover
 ## 📁 Estrutura de arquivos
 
 ```
-atividade-js-tarefas/
+tarefa-filtro-status-javascript/
 ├── index.html
 ├── css/
 │   └── style.css
@@ -40,18 +40,23 @@ cd tarefa-filtro-status-javascript
 
 Depois, abra o `index.html` no navegador.
 
-## 💡 O que estou praticando com este projeto
+## 💡 O que pratiquei com este projeto
 
-- Array global que persiste entre eventos (estado da aplicação)
+- Array global (`let`) que persiste e é atualizado entre eventos (estado da aplicação)
 - Criação de objetos com `id` único (`Date.now()`)
 - `Array.push()` para adicionar itens
-- Função reutilizável de renderização, chamada a partir de múltiplos eventos
+- `Array.filter()` para remover itens e para calcular contagens condicionais
+- Inversão de valor booleano (`!valor`) para alternar status
+- Função reutilizável de renderização, chamada a partir de múltiplos eventos (adicionar, concluir, remover)
 - Criação dinâmica de elementos (`createElement`, `appendChild`) — mesmo padrão do exercício de catálogo
-- Próximos passos: `Array.filter()` (remover), alternância de propriedade booleana (concluir), e contagem condicional (contador de pendentes)
+- Closures: acesso a variáveis do escopo externo (`tarefa`) dentro de callbacks de evento criados num loop
+- Diferença entre `const` e `let` na prática (quando uma variável precisa ser reatribuída)
 
-## 🚧 Status
+## 🔭 Próximos passos possíveis
 
-Projeto em andamento — Parte 1 (adicionar) e parte da renderização (criação dos elementos) concluídas. Faltam: montagem dos elementos na árvore DOM, eventos de concluir/remover, e contador.
+- Persistir as tarefas com `localStorage`, para não perder a lista ao recarregar a página
+- Filtro visual (mostrar só pendentes / só concluídas)
+- Edição do texto de uma tarefa já existente
 
 ---
 
